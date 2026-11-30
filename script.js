@@ -79,13 +79,11 @@ const translations = {
   "Zhvilluese Softuerike – Projekti AAB Chatbot": "Software Developer – AAB Chatbot Project",
   "Kolegji AAB | Janar 2026 – aktualisht": "AAB College | January 2026 – present",
   "Zhvilluese e asistentit virtual të Kolegjit, në organizimin e informacionit institucional dhe lehtësimin e qasjes në informacionet e Kolegjit për studentet aktual, studenteve të ardhshëm, profesorëve dhe të gjithë të interesuave për Kolegjin.": "Developer of the College's virtual assistant, responsible for organizing institutional information and improving access to College information for current and prospective students, professors and everyone interested in the College.",
-  "Praktikante e IT-së vullnetarisht": "Volunteer IT Intern",
+  "Praktikante e IT-së": "IT Intern",
   "Kolegji AAB | 2026 – aktualisht": "AAB College | 2026 – present",
   "Monitorim i laboratorëve kompjuterik; kontroll i funksionalitetit të kompjuterëve dhe pajisjeve; identifikim dhe raportim i problemeve teknike; verifikim i programeve të instaluara; instalim dhe konfigurim i aplikacioneve të nevojshme për mësim; mirëmbajtje bazike dhe ndihmë në zgjidhjen e problemeve.": "Monitoring computer laboratories; checking the functionality of computers and equipment; identifying and reporting technical issues; verifying installed software; installing and configuring applications required for learning; basic maintenance and assistance with problem-solving.",
   "Arkëtare – Albi Market, Albi Mall": "Cashier – Albi Market, Albi Mall",
-  "Përpunim i pagesave dhe transaksioneve, shërbim ndaj klientëve dhe organizim i detyrave të përditshme me saktësi e përgjegjësi.": "Processing payments and transactions, serving customers and organizing daily tasks accurately and responsibly.",
   "Arkëtare – KAM Market": "Cashier – KAM Market",
-  "Menaxhim i pagesave, shërbim ndaj klientëve dhe bashkëpunim me kolegët në një ambient dinamik pune.": "Managing payments, serving customers and collaborating with colleagues in a dynamic work environment.",
   "AAB Chatbot": "AAB Chatbot",
   "Python | Projekt real ende në zhvillim dhe testim..": "Python | Real project currently under development and testing.",
   "Asistent virtual për studentët, profesorët dhe përdoruesit e jashtëm të Kolegjit AAB, që lehtëson qasjen në informacione për fakultetet, programet akademike, shërbimet dhe lokacionet.": "A virtual assistant for students, professors and external users of AAB College that simplifies access to information about faculties, academic programs, services and locations.",
@@ -95,12 +93,14 @@ const translations = {
   "Sistem i Monitorimit të Sjelljes së Dyshimtë i Bazuar në Inteligjencë Artificiale": "AI-Based Suspicious Behavior Monitoring System",
   "Python | AI/ML | Computer Vision | Projekt akademik ende në zhvillim dhe testim…": "Python | AI/ML | Computer Vision | Academic project under development and testing...",
   "Koncept për analizimin e pamjeve nga kamerat dhe identifikimin e aktiviteteve potencialisht të dyshimta, si përleshjet fizike, personat me maska dhe prania e armëve.": "A concept for analyzing camera footage and identifying potentially suspicious activities, including physical fights, masked individuals and the presence of weapons.",
+  "Parashihen përdorimi i teknikave Computer Vision dhe Machine Learning, gjenerimi i alarmeve dhe ruajtja e pamjeve si dëshmi, me verifikim nga personeli përgjegjës.": "Planned features include Computer Vision and Machine Learning techniques, alert generation, and saving footage as evidence for review by authorized personnel.",
   "Sistem për Zbulimin e Mashtrimeve me Kartela Bankare": "Bank Card Fraud Detection System",
   "Python | Machine Learning": "Python | Machine Learning",
   "Klasifikim i transaksioneve si të ligjshme ose potencialisht mashtruese, përmes Logistic Regression dhe Random Forest; përfshin analizimin e të dhënave dhe identifikimin e modeleve të pazakonta.": "Classification of transactions as legitimate or potentially fraudulent using Logistic Regression and Random Forest; includes data analysis and identification of unusual patterns.",
   "Sistem për Menaxhimin e Klinikës Dentare": "Dental Clinic Management System",
   "Aplikacion për menaxhimin e pacientëve, termineve dhe shërbimeve dentare, i organizuar sipas arkitekturës Model-View-Controller (MVC), me logjikë backend-i dhe operacione CRUD.": "An application for managing patients, appointments and dental services, organized using the Model-View-Controller (MVC) architecture, with backend logic and CRUD operations.",
   "Sistem për Menaxhimin e Projekteve": "Project Management System",
+  "Cisco Packet Tracker | Ipv4,Subnetting, Router, Switch | Configurim": "Cisco Packet Tracer | IPv4, Subnetting, Router, Switch | Configuration",
   "Aplikacion për organizimin e projekteve, ekipeve dhe detyrave, me funksionalitete administrative, operacione CRUD dhe integrim me bazën e të dhënave.": "An application for organizing projects, teams and tasks, with administrative features, CRUD operations and database integration.",
   "Platformë për Menaxhimin e Kurseve Online": "Online Course Management Platform",
   "Aplikacion ueb për administrimin e kurseve dhe materialeve mësimore, me integrim të frontend-it, backend-it dhe bazës së të dhënave.": "A web application for managing courses and learning materials, integrating the frontend, backend and database.",
@@ -109,6 +109,8 @@ const translations = {
   "Lojë me numra": "Number Game",
   "Lojë e thjeshtë dhe e bazuar në logjikë.Nga numrat që fut ajo kthen numrin më të madh, më të vogël dhe mesatarin në një mënyrë më atraktive.": "A simple logic-based game. Based on entered numbers, it returns the largest, smallest and average values in an engaging way.",
   "Lojë: Drita dhe Hija": "Game: Light and Shadow",
+  "Java | Projekt akademik ende në zhvillim…": "Java | Academic project currently in development...",
+  "HTML | CSS | Python | Projekt akademik ende në zhvillim…": "HTML | CSS | Python | Academic project currently in development...",
   "Lojë bashkëpunuese për dy lojtarë, me mekanika interaktive, nivele te ndryshme, kontrolle të njëkohshme dhe zbulim të përplasjeve": "A cooperative two-player game with interactive mechanics, different levels, simultaneous controls and collision detection.",
   "Weather App": "Weather App",
   "Zhvillimi i një aplikacioni web që analizon kushtet e motit në lokacione të ndryshme në Kosovë dhe rekomandon destinacione, aktivitete dhe kohën më të përshtatshme për dalje. Përfshin parashikimin orë pas ore, krahasimin e lokacioneve, sugjerimet për veshje dhe një asistent bisedor për rekomandime të personalizuara.": "Development of a web application that analyzes weather conditions in different locations in Kosovo and recommends destinations, activities and the best time to go outside. It includes hourly forecasts, location comparisons, clothing suggestions and a conversational assistant for personalized recommendations.",
@@ -123,11 +125,12 @@ const translations = {
   "• Bazat e të dhënave:": "• Databases:",
   "• Frameworks dhe veglat e zhvillimit:": "• Frameworks and development tools:",
   "• Inteligjenca artificiale dhe Machine Learning:": "• Artificial Intelligence and Machine Learning:",
+  "Logistic Regression, Random Forest, Computer Vision, klasifikimi binar, përgatitja e të dhënave (Dataset Preparation) dhe trajnimi i modeleve (Model Training).": "Logistic Regression, Random Forest, Computer Vision, binary classification, dataset preparation and model training.",
   "Komunikim efektiv dhe prezantim publik.": "Effective communication and public presentation.",
   "Përgjegjësi, organizim i detyrave dhe menaxhim i kohës.": "Responsibility, task organization and time management.",
   "Përshtatje me teknologji dhe vegla të reja.": "Adaptability to new technologies and tools.",
   "Gatishmëri për të mësuar, për të përballuar sfida dhe për zhvillim të vazhdueshëm profesional në IT.": "Eager to learn, face challenges and pursue continuous professional development in IT.",
-  "“Besoj se profesionalizmi ndërtohet përmes përkushtimit, të mësuarit të vazhdueshëm dhe guximit për të sfiduar veten. Synimi im është të rritem çdo ditë si profesioniste dhe të bëhem një inxhiniere që kontribuon me dije, inovacion dhe zgjidhje konkrete në botën e teknologjisë.”": "“I believe professionalism is built through dedication, continuous learning and the courage to challenge myself. My goal is to grow every day as a professional and become an engineer who contributes knowledge, innovation and practical solutions to the world of technology.”",
+  "“Besoj se profesionalizmi ndërtohet përmes përkushtimit, të mësuarit të vazhdueshëm dhe guximit për të sfiduar veten. Synimi im është të rritem çdo ditë si profesioniste dhe të bëhem një inxhiniere që kontribuon me dije, inovacion dhe zgjidhje konkrete në botën e teknologjisë.”": "“I believe in continuous learning, purposeful innovation, and building technology that makes a difference.”",
   "Balet – Ballet Club of Prishtina": "Ballet – Ballet Club of Prishtina",
   "Gazetari dhe Prezantime Publike – Akademia Evolucion": "Journalism and Public Presentations – Evolucion Academy",
   "Karate Club – Fushë Kosovë": "Karate Club – Fushe Kosove",
@@ -205,7 +208,9 @@ function setLanguage(language) {
   document.querySelectorAll(".language-option").forEach((option) => {
     option.classList.toggle("active", option.dataset.language === language);
   });
-  languageToggle.setAttribute("aria-label", isEnglish ? "Switch to Albanian" : "Switch to English");
+  if (languageToggle) {
+    languageToggle.setAttribute("aria-label", isEnglish ? "Switch to Albanian" : "Switch to English");
+  }
   contactModal.querySelector(".contact-modal-backdrop").setAttribute(
     "aria-label",
     isEnglish ? "Close contact dialog" : "Mbyll dritaren e kontaktit"
@@ -214,10 +219,13 @@ function setLanguage(language) {
   localStorage.setItem("portfolio-language", language);
 }
 
-languageToggle.addEventListener("click", () => {
-  const nextLanguage = document.documentElement.lang === "sq" ? "en" : "sq";
-  setLanguage(nextLanguage);
-});
+// Albanian remains available in the translations and this optional switch handler.
+if (languageToggle) {
+  languageToggle.addEventListener("click", () => {
+    const nextLanguage = document.documentElement.lang === "sq" ? "en" : "sq";
+    setLanguage(nextLanguage);
+  });
+}
 
 const contactToggle = document.querySelector(".contact-toggle");
 const contactModal = document.getElementById("contact-modal");
@@ -259,4 +267,4 @@ contactDialog.addEventListener("keydown", (event) => {
   }
 });
 
-setLanguage(localStorage.getItem("portfolio-language") === "en" ? "en" : "sq");
+setLanguage("en");
