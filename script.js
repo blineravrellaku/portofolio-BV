@@ -204,7 +204,7 @@ const translations = {
   "DOKU.TECH 2026 – ekipet prezantuese të AAB Chatbot": "DOKU.TECH 2026 – the AAB Chatbot presentation teams",
   "DOKU.TECH 2026 – prezantim para vizitorëve dhe mediave": "DOKU.TECH 2026 – presentation to visitors and media",
   "DOKU.TECH 2026 – ekipi i Kolegjit AAB dhe ekipet studente": "DOKU.TECH 2026 – AAB College team and student teams",
-  "DOKU.TECH 2026 – prezantimi i ekipit të AAB Chatbot dhe standi i projektit": "DOKU.TECH 2026 – AAB Chatbot team presentation and project stand",
+  "Stenda e AAB-së në DOKU.TECH 2026": "AAB Chatbot stand at DOKU.TECH 2026",
   "LINKPLUS IT – aktivitet profesional dhe vizitë studimore": "LINKPLUS IT – professional activity and study visit",
   "LINKPLUS IT – pjesëmarrje në aktivitetin profesional": "LINKPLUS IT – participation in the professional activity",
   "Women's Football Club – Fushë Kosovë": "Women's Football Club – Fushe Kosove",
