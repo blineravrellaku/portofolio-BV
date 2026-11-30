@@ -2,6 +2,10 @@ const header = document.querySelector(".site-header");
 const menuButton = document.querySelector(".menu-toggle");
 const navigation = document.querySelector(".main-nav");
 
+if (window.location.search || window.location.hash) {
+  window.history.replaceState(null, "", window.location.pathname);
+}
+
 window.addEventListener("scroll", () => {
   header.classList.toggle("scrolled", window.scrollY > 24);
 }, { passive: true });
@@ -13,9 +17,19 @@ menuButton.addEventListener("click", () => {
 
 navigation.addEventListener("click", (event) => {
   if (event.target.matches("a")) {
+    event.preventDefault();
     navigation.classList.remove("open");
     menuButton.setAttribute("aria-expanded", "false");
+    const target = document.querySelector(event.target.getAttribute("href"));
+    if (target) {
+      target.scrollIntoView({ behavior: "smooth" });
+    }
   }
+});
+
+document.querySelector(".brand").addEventListener("click", (event) => {
+  event.preventDefault();
+  document.getElementById("top").scrollIntoView({ behavior: "smooth" });
 });
 
 const observer = new IntersectionObserver((entries) => {
