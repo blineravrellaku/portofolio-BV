@@ -182,6 +182,12 @@ const translations = {
   "17 shtator 2026": "September 17, 2026",
   "Mirënjohje për angazhimin e vazhdueshëm, përkushtimin dhe kontributin në projektin AAB Chatbot.": "Recognition for continuous engagement, dedication and contribution to the AAB Chatbot project.",
   "Ndarë nga Fakulteti i Shkencave Kompjuterike në Kolegjin AAB për profesionalizmin dhe përkushtimin në praktikë.": "Awarded by the Faculty of Computer Sciences at AAB College for professionalism and dedication during the internship.",
+  "FOTOGRAFI DHE MOMENTE": "PHOTOS AND MOMENTS",
+  "GALERIJA IME": "MY GALLERY",
+  "SHIKO GALERINË": "VIEW GALLERY",
+  "Mirënjohje për projektin AAB Chatbot – Fakulteti i Shkencave Kompjuterike, AAB": "Recognition for the AAB Chatbot project – Faculty of Computer Sciences, AAB",
+  "KosICT 2025 – 10–11 tetor 2025, TechPark Prishtina": "KosICT 2025 – October 10–11, 2025, TechPark Prishtina",
+  "KosICT 2025 – pjesëmarrje në ngjarjen e teknologjisë dhe inovacionit": "KosICT 2025 – participation in the technology and innovation event",
   "Introduction to Java Programming – Kolegji AAB": "Introduction to Java Programming – AAB College",
   "Shkurt 2024": "February 2024",
   "Trajnim në programimin Java, i ndjekur gjatë periudhës së shkollimit të mesëm kur isha nxënëse.": "Java programming training completed during secondary school.",
@@ -202,8 +208,8 @@ const translatableElements = document.querySelectorAll(
   ".main-nav a, .eyebrow, .hero-quote, .section-heading h2, .profile-text, .timeline-item h3, " +
   ".timeline-item p, .timeline-item li, .certificate-media figcaption, .project-card h3, .project-card .tags, .project-card li, " +
   ".skill-group h3, .skill-group p, .personal-skills li, .closing-quote, .hero-meta span, " +
-  ".contact-toggle, .contact-dialog-eyebrow, .contact-dialog h2, .contact-dialog-description, " +
-  ".contact-dialog-label"
+  ".contact-toggle, .gallery-toggle, .contact-dialog-eyebrow, .contact-dialog h2, .contact-dialog-description, " +
+  ".contact-dialog-label, .gallery-eyebrow, .gallery-dialog h2, .gallery-grid figcaption"
 );
 
 translatableElements.forEach((element) => {
@@ -264,8 +270,33 @@ contactToggle.addEventListener("click", () => {
 
 contactCloseButtons.forEach((button) => button.addEventListener("click", closeContactDialog));
 
+const galleryModal = document.getElementById("gallery-modal");
+const galleryToggleButtons = document.querySelectorAll(".gallery-toggle");
+const galleryCloseButtons = galleryModal.querySelectorAll(".gallery-modal-backdrop, .gallery-dialog-close");
+const galleryDialog = galleryModal.querySelector(".gallery-dialog");
+
+function closeGalleryDialog() {
+  galleryModal.hidden = true;
+  galleryToggleButtons.forEach((button) => button.setAttribute("aria-expanded", "false"));
+  if (lastFocusedElement) lastFocusedElement.focus();
+}
+
+galleryToggleButtons.forEach((button) => {
+  button.addEventListener("click", () => {
+    lastFocusedElement = document.activeElement;
+    galleryModal.hidden = false;
+    galleryToggleButtons.forEach((toggle) => toggle.setAttribute("aria-expanded", "true"));
+    galleryModal.querySelector(".gallery-dialog-close").focus();
+  });
+});
+
+galleryCloseButtons.forEach((button) => button.addEventListener("click", closeGalleryDialog));
+
 document.addEventListener("keydown", (event) => {
-  if (event.key === "Escape" && !contactModal.hidden) closeContactDialog();
+  if (event.key === "Escape") {
+    if (!contactModal.hidden) closeContactDialog();
+    if (!galleryModal.hidden) closeGalleryDialog();
+  }
 });
 
 contactDialog.addEventListener("keydown", (event) => {
@@ -274,6 +305,21 @@ contactDialog.addEventListener("keydown", (event) => {
   const firstElement = focusableElements[0];
   const lastElement = focusableElements[focusableElements.length - 1];
 
+  if (event.shiftKey && document.activeElement === firstElement) {
+    event.preventDefault();
+    lastElement.focus();
+  } else if (!event.shiftKey && document.activeElement === lastElement) {
+    event.preventDefault();
+    firstElement.focus();
+  }
+});
+
+galleryDialog.addEventListener("keydown", (event) => {
+  if (event.key !== "Tab") return;
+  const focusableElements = Array.from(galleryDialog.querySelectorAll("button:not([disabled])"));
+  if (!focusableElements.length) return;
+  const firstElement = focusableElements[0];
+  const lastElement = focusableElements[focusableElements.length - 1];
   if (event.shiftKey && document.activeElement === firstElement) {
     event.preventDefault();
     lastElement.focus();

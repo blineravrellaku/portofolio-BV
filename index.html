@@ -34,6 +34,7 @@
         <span class="language-option" data-language="en">ENGLISH</span>
       </button>
       -->
+      <button class="gallery-toggle" type="button" aria-controls="gallery-modal" aria-expanded="false">GALERI</button>
       <button class="contact-toggle" type="button" aria-controls="contact-modal" aria-expanded="false">KONTAKT</button>
     </div>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Menu">
@@ -64,6 +65,29 @@
       </div>
     </section>
   </div>
+
+  <div class="gallery-modal" id="gallery-modal" hidden>
+        <button class="gallery-modal-backdrop" type="button" aria-label="Mbyll galerinë"></button>
+        <section class="gallery-dialog" role="dialog" aria-modal="true" aria-labelledby="gallery-title">
+          <button class="gallery-dialog-close" type="button" aria-label="Mbyll">×</button>
+          <p class="gallery-eyebrow">FOTOGRAFI DHE MOMENTE</p>
+          <h2 id="gallery-title">GALERIJA IME</h2>
+          <div class="gallery-grid">
+            <figure>
+              <img src="certifukuar-chatbot.jpeg" alt="Mirënjohje nga Fakulteti i Shkencave Kompjuterike për projektin AAB Chatbot">
+              <figcaption>Mirënjohje për projektin AAB Chatbot – Fakulteti i Shkencave Kompjuterike, AAB</figcaption>
+            </figure>
+            <figure>
+              <img src="kosict2025.jpeg" alt="KosICT 2025">
+              <figcaption>KosICT 2025 – 10–11 tetor 2025, TechPark Prishtina</figcaption>
+            </figure>
+            <figure>
+              <img src="kositc2025-foto2.jpeg" alt="Pjesëmarrja në KosICT 2025">
+              <figcaption>KosICT 2025 – pjesëmarrje në ngjarjen e teknologjisë dhe inovacionit</figcaption>
+            </figure>
+          </div>
+        </section>
+      </div>
 
   <main id="top">
     <section class="hero" aria-labelledby="hero-name">
@@ -529,6 +553,7 @@ e teknologjisë.”</blockquote>
         <a href="https://linkedin.com/in/blinera-vrellaku-8664213a6/" target="_blank" rel="noreferrer">linkedin.com/in/blinera-vrellaku-8664213a6/</a>
       </div>
       <a class="download-cv" id="download-cv" href="CV.pdf" download hidden>CV.pdf</a>
+      <button class="footer-gallery-toggle gallery-toggle" type="button" aria-controls="gallery-modal" aria-expanded="false">SHIKO GALERINË</button>
     </footer>
   </main>
 
