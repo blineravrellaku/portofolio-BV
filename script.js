@@ -63,14 +63,6 @@ const sectionObserver = new IntersectionObserver((entries) => {
 
 indexedSections.forEach((section) => sectionObserver.observe(section));
 
-fetch("CV.pdf", { method: "HEAD" })
-  .then((response) => {
-    if (response.ok) {
-      document.getElementById("download-cv").hidden = false;
-    }
-  })
-  .catch(() => {});
-
 const translations = {
   "PROFILI PROFESIONAL": "PROFESSIONAL PROFILE",
   "ARSIMI": "EDUCATION",
