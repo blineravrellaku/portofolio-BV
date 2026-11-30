@@ -190,6 +190,7 @@ const translations = {
   "FOTOGRAFI DHE MOMENTE": "PHOTOS AND MOMENTS",
   "GALERIA IME": "MY GALLERY",
   "Foto profesionale": "Professional portrait",
+  "Intervistë për ATV gjatë prezantimit të projektit AAB Chatbot": "ATV interview during the presentation of the AAB Chatbot project",
   "SHIKO GALERINË": "VIEW GALLERY",
   "Mirënjohje për projektin AAB Chatbot – Fakulteti i Shkencave Kompjuterike, AAB": "Recognition for the AAB Chatbot project – Faculty of Computer Sciences, AAB",
   "KosICT 2025 – 10–11 tetor 2025, TechPark Prishtina": "KosICT 2025 – October 10–11, 2025, TechPark Prishtina",
