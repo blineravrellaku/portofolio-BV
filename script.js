@@ -98,7 +98,7 @@ const translations = {
   "Monitorim i laboratorëve kompjuterik; kontroll i funksionalitetit të kompjuterëve dhe pajisjeve; identifikim dhe raportim i problemeve teknike; verifikim i programeve të instaluara; instalim dhe konfigurim i aplikacioneve të nevojshme për mësim; mirëmbajtje bazike dhe ndihmë në zgjidhjen e problemeve.": "Monitoring computer laboratories; checking the functionality of computers and equipment; identifying and reporting technical issues; verifying installed software; installing and configuring applications required for learning; basic maintenance and assistance with problem-solving.",
   "Arkëtare – Albi Market, Albi Mall": "Cashier – Albi Market, Albi Mall",
   "Arkëtare – KAM Market": "Cashier – KAM Market",
-  "Arkëtare – Furra Adi": "Cashier – Furra Adi",
+  "Arkëtare – Adi Bakery": "Cashier – Adi Bakery",
   "AAB Chatbot": "AAB Chatbot",
   "Python | Projekt real ende në zhvillim dhe testim..": "Python | Real project currently under development and testing.",
   "Asistent virtual për studentët, profesorët dhe përdoruesit e jashtëm të Kolegjit AAB, që lehtëson qasjen në informacione për fakultetet, programet akademike, shërbimet dhe lokacionet.": "A virtual assistant for students, professors and external users of AAB College that simplifies access to information about faculties, academic programs, services and locations.",
