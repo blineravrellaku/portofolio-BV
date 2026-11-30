@@ -291,12 +291,43 @@ const galleryModal = document.getElementById("gallery-modal");
 const galleryToggleButtons = document.querySelectorAll(".gallery-toggle");
 const galleryCloseButtons = galleryModal.querySelectorAll(".gallery-modal-backdrop, .gallery-dialog-close");
 const galleryDialog = galleryModal.querySelector(".gallery-dialog");
+const galleryLightbox = galleryModal.querySelector(".gallery-lightbox");
+const galleryLightboxImage = galleryLightbox.querySelector(".gallery-lightbox-image");
+const galleryLightboxCloseButtons = galleryLightbox.querySelectorAll(".gallery-lightbox-backdrop, .gallery-lightbox-close");
+const galleryImages = galleryDialog.querySelectorAll(".gallery-grid img");
+let activeGalleryImage;
+
+function closeGalleryLightbox() {
+  galleryLightbox.hidden = true;
+  if (activeGalleryImage) activeGalleryImage.focus();
+}
 
 function closeGalleryDialog() {
+  galleryLightbox.hidden = true;
   galleryModal.hidden = true;
   galleryToggleButtons.forEach((button) => button.setAttribute("aria-expanded", "false"));
   if (lastFocusedElement) lastFocusedElement.focus();
 }
+
+function openGalleryLightbox(image) {
+  activeGalleryImage = image;
+  galleryLightboxImage.src = image.currentSrc || image.src;
+  galleryLightboxImage.alt = image.alt;
+  galleryLightbox.hidden = false;
+  galleryLightbox.querySelector(".gallery-lightbox-close").focus();
+}
+
+galleryImages.forEach((image) => {
+  image.tabIndex = 0;
+  image.setAttribute("role", "button");
+  image.setAttribute("aria-label", image.alt);
+  image.addEventListener("click", () => openGalleryLightbox(image));
+  image.addEventListener("keydown", (event) => {
+    if (event.key !== "Enter" && event.key !== " ") return;
+    event.preventDefault();
+    openGalleryLightbox(image);
+  });
+});
 
 galleryToggleButtons.forEach((button) => {
   button.addEventListener("click", () => {
@@ -308,11 +339,15 @@ galleryToggleButtons.forEach((button) => {
 });
 
 galleryCloseButtons.forEach((button) => button.addEventListener("click", closeGalleryDialog));
+galleryLightboxCloseButtons.forEach((button) => button.addEventListener("click", closeGalleryLightbox));
 
 document.addEventListener("keydown", (event) => {
   if (event.key === "Escape") {
     if (!contactModal.hidden) closeContactDialog();
-    if (!galleryModal.hidden) closeGalleryDialog();
+    if (!galleryModal.hidden) {
+      if (!galleryLightbox.hidden) closeGalleryLightbox();
+      else closeGalleryDialog();
+    }
   }
 });
 
@@ -333,7 +368,10 @@ contactDialog.addEventListener("keydown", (event) => {
 
 galleryDialog.addEventListener("keydown", (event) => {
   if (event.key !== "Tab") return;
-  const focusableElements = Array.from(galleryDialog.querySelectorAll("button:not([disabled])"));
+  const selector = galleryLightbox.hidden
+    ? "button:not([disabled]), .gallery-grid img[tabindex='0']"
+    : ".gallery-lightbox-close";
+  const focusableElements = Array.from(galleryDialog.querySelectorAll(selector));
   if (!focusableElements.length) return;
   const firstElement = focusableElements[0];
   const lastElement = focusableElements[focusableElements.length - 1];
