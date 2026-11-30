@@ -216,7 +216,7 @@ const translations = {
   "Trajnim në programimin Java, i ndjekur gjatë periudhës së shkollimit të mesëm kur isha nxënëse.": "Java programming training completed during secondary school.",
   "Soft Skills and Career Guidance – KCSF dhe USAID Kosovo": "Soft Skills and Career Guidance – KCSF and USAID Kosovo",
   "Trajnim për të rinj, i fokusuar në zhvillimin e aftësive ndërpersonale dhe orientimin profesional.": "Youth training focused on developing interpersonal skills and professional orientation.",
-  "Televizion dhe Gazetari në Radio – Akademia Evolucion": "Television and Radio Journalism – Evolucion Academy",
+  "Gazetari televizive dhe radio – Akademia Evolucion": "Television and Radio Journalism – Evolucion Academy",
   "2017/2018": "2017/2018",
   "Certifikim në fushën e gazetarisë televizive dhe radiofonike.": "Certification in television and radio journalism.",
   "KONTAKT": "CONTACT",
