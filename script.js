@@ -192,6 +192,7 @@ const translations = {
   "Foto profesionale": "Professional portrait",
   "Intervistë për ATV gjatë prezantimit të projektit AAB Chatbot": "ATV interview during the presentation of the AAB Chatbot project",
   "SHIKO GALERINË": "VIEW GALLERY",
+  "Për të mësuar më shumë rreth eventeve dhe certifikimeve, shtypni butonin «Shiko galerinë».": "To learn more about events and certifications, click the “View Gallery” button.",
   "Mirënjohje për projektin AAB Chatbot – Fakulteti i Shkencave Kompjuterike, AAB": "Recognition for the AAB Chatbot project – Faculty of Computer Sciences, AAB",
   "KosICT 2025 – 10–11 tetor 2025, TechPark Prishtina": "KosICT 2025 – October 10–11, 2025, TechPark Prishtina",
   "KosICT 2025 – pjesëmarrje në ngjarjen e teknologjisë dhe inovacionit": "KosICT 2025 – participation in the technology and innovation event",
@@ -232,7 +233,7 @@ const translatableElements = document.querySelectorAll(
   ".timeline-item p, .timeline-item li, .certificate-media figcaption, .project-card h3, .project-card .tags, .project-card li, " +
   ".skill-group h3, .skill-group p, .personal-skills li, .closing-quote, .hero-meta span, " +
   ".contact-toggle, .gallery-toggle, .contact-dialog-eyebrow, .contact-dialog h2, .contact-dialog-description, " +
-  ".contact-dialog-label, .gallery-eyebrow, .gallery-dialog h2, .gallery-grid figcaption"
+  ".contact-dialog-label, .gallery-eyebrow, .gallery-dialog h2, .gallery-grid figcaption, .footer-gallery-description"
 );
 
 translatableElements.forEach((element) => {
