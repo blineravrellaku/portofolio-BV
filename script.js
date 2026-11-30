@@ -181,6 +181,7 @@ const translations = {
   "Mirënjohje nga Fakulteti i Shkencave Kompjuterike – AAB Chatbot": "Recognition from the Faculty of Computer Sciences – AAB Chatbot",
   "17 shtator 2026": "September 17, 2026",
   "Mirënjohje për angazhimin e vazhdueshëm, përkushtimin dhe kontributin në projektin AAB Chatbot.": "Recognition for continuous engagement, dedication and contribution to the AAB Chatbot project.",
+  "Ndarë nga Fakulteti i Shkencave Kompjuterike në Kolegjin AAB për profesionalizmin dhe përkushtimin në praktikë.": "Awarded by the Faculty of Computer Sciences at AAB College for professionalism and dedication during the internship.",
   "Introduction to Java Programming – Kolegji AAB": "Introduction to Java Programming – AAB College",
   "Shkurt 2024": "February 2024",
   "Trajnim në programimin Java, i ndjekur gjatë periudhës së shkollimit të mesëm kur isha nxënëse.": "Java programming training completed during secondary school.",
@@ -199,7 +200,7 @@ const translations = {
 
 const translatableElements = document.querySelectorAll(
   ".main-nav a, .eyebrow, .hero-quote, .section-heading h2, .profile-text, .timeline-item h3, " +
-  ".timeline-item p, .timeline-item li, .project-card h3, .project-card .tags, .project-card li, " +
+  ".timeline-item p, .timeline-item li, .certificate-media figcaption, .project-card h3, .project-card .tags, .project-card li, " +
   ".skill-group h3, .skill-group p, .personal-skills li, .closing-quote, .hero-meta span, " +
   ".contact-toggle, .contact-dialog-eyebrow, .contact-dialog h2, .contact-dialog-description, " +
   ".contact-dialog-label"
