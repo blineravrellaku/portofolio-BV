@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="sq">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,14 +8,14 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=language-toggle">
 </head>
 <body>
   <header class="site-header">
     <a class="brand" href="#top" aria-label="BLINERA VRELLAKU">BV</a>
-    <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+    <nav class="main-nav" id="main-nav" aria-label="Navigimi kryesor">
       <a href="#profili">PROFILI PROFESIONAL</a>
-      <a href="#arsimi">ARSIMIMI</a>
+      <a href="#arsimi">ARSIMI</a>
       <a href="#pervoja">PËRVOJA PROFESIONALE</a>
       <a href="#projektet">PROJEKTET PROFESIONALE DHE AKADEMIKE</a>
       <a href="#certifikata">CERTIFIKATA DHE TRAJNIME</a>
@@ -23,21 +23,18 @@
       <a href="#prezantime">PREZANTIME, KONFERENCA DHE ARRITJE</a>
       <a href="#aktivitetet">AKTIVITETE ARTISTIKE, SPORTIVE DHE RINORE</a>
       <a href="#aftesite-personale">AFTËSITË PERSONALE</a>
-      <a href="#kontakti">TELEFON  /  EMAIL</a>
+      <a href="#kontakti">TELEFON  /  E-POSTË</a>
     </nav>
     <div class="header-actions">
-      <!-- Albanian language switch is kept here for possible future use. -->
-      <!--
-      <button class="language-toggle" type="button" aria-label="Switch to English">
+      <button class="language-toggle" type="button" aria-label="Kalo në anglisht">
         <span class="language-option active" data-language="sq">SHQIP</span>
         <span class="language-divider">/</span>
         <span class="language-option" data-language="en">ENGLISH</span>
       </button>
-      -->
       <button class="gallery-toggle" type="button" aria-controls="gallery-modal" aria-expanded="false">GALERI</button>
       <button class="contact-toggle" type="button" aria-controls="contact-modal" aria-expanded="false">KONTAKT</button>
     </div>
-    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Menu">
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Hap menynë">
       <span></span><span></span>
     </button>
   </header>
@@ -47,19 +44,19 @@
     <section class="contact-dialog" role="dialog" aria-modal="true" aria-labelledby="contact-dialog-title" aria-describedby="contact-dialog-description">
       <button class="contact-dialog-close" type="button" aria-label="Mbyll">×</button>
       <p class="contact-dialog-eyebrow">KONTAKT</p>
-      <h2 id="contact-dialog-title">Më kontakto</h2>
-      <p class="contact-dialog-description" id="contact-dialog-description">Për mundësi pune, bashkëpunime ose pyetje, mund të më kontaktosh:</p>
+      <h2 id="contact-dialog-title">Më kontaktoni</h2>
+      <p class="contact-dialog-description" id="contact-dialog-description">Për mundësi pune, bashkëpunime ose pyetje, mund të më kontaktoni:</p>
       <div class="contact-dialog-links">
         <a href="tel:+38345493181">
           <span class="contact-dialog-label">TELEFON</span>
           <strong>(+383) 045 493 181</strong>
         </a>
         <a href="mailto:blinera.vrellaku@universitetiaab.com">
-          <span class="contact-dialog-label">EMAIL</span>
+          <span class="contact-dialog-label">E-POSTË</span>
           <strong>blinera.vrellaku@universitetiaab.com</strong>
         </a>
         <a href="mailto:blineravrellaku9@gmail.com">
-          <span class="contact-dialog-label">EMAIL ALTERNATIV</span>
+          <span class="contact-dialog-label">E-POSTË ALTERNATIVE</span>
           <strong>blineravrellaku9@gmail.com</strong>
         </a>
       </div>
@@ -172,9 +169,7 @@
             <img class="hero-photo" src="blinki.jpg" alt="BLINERA VRELLAKU">
           </div>
           <div class="hero-title">
-            <p class="eyebrow">Studente
-e Inxhinierisë Softuerike  |  Zhvilluese Softuerike e AAB Chatbot  | 
-Praktikante e IT-së</p>
+            <p class="eyebrow">Studente e Inxhinierisë Softuerike  |  Zhvilluese e softuerit për AAB Chatbot  |  Praktikante e IT-së</p>
             <h1 id="hero-name">BLINERA<br>VRELLAKU</h1>
           </div>
         </div>
@@ -190,12 +185,11 @@ Praktikante e IT-së</p>
   181</a>
         </div>
         <div>
-          <span>EMAIL</span>
+          <span>E-POSTË</span>
           <a href="mailto:blinera.vrellaku@universitetiaab.com">blinera.vrellaku@universitetiaab.com</a>
         </div>
         <div>
-          <span>EMAIL
-  ALTERNATIV</span>
+          <span>E-POSTË ALTERNATIVE</span>
           <a href="mailto:blineravrellaku9@gmail.com">blineravrellaku9@gmail.com</a>
         </div>
         <div>
@@ -211,21 +205,12 @@ Praktikante e IT-së</p>
       <div class="section-heading reveal">
         <h2>PROFILI PROFESIONAL</h2>
       </div>
-      <p class="profile-text reveal">Studente e vitit të
-tretë në Fakultetin e Shkencave Kompjuterike, drejtimi Inxhinieri Softuerike,
-në Kolegjin AAB. E interesuar në zhvillimin e softuerit, inteligjencën
-artificiale, mësimin makinerik, aplikacionet ueb dhe desktop, si dhe sistemet e
-bazave të të dhënave. Kam përvojë akademike dhe praktike në zhvillimin e
-aplikacioneve, programimin frontend dhe backend, bazat relacionale të të
-dhënave dhe algoritmet e mësimit makinerik. Më motivojnë mësimi i vazhdueshëm,
-mendimi analitik dhe krijimi i zgjidhjeve teknologjike. Përvojat në gazetari,
-prezantim publik dhe aktivitete sportive kanë forcuar aftësitë e mia
-komunikuese, disiplinën dhe vetëbesimin.</p>
+      <p class="profile-text reveal">Jam studente në vitin e tretë të programit të Inxhinierisë Softuerike në Fakultetin e Shkencave Kompjuterike të Kolegjit AAB. Jam e interesuar për zhvillimin e softuerit, inteligjencën artificiale, mësimin makinerik, aplikacionet ueb dhe desktop, si dhe sistemet e bazave të të dhënave. Kam përvojë akademike dhe praktike në zhvillimin e aplikacioneve, programimin front-end dhe back-end, bazat relacionale të të dhënave dhe algoritmet e mësimit makinerik. Më motivojnë të mësuarit e vazhdueshëm, mendimi analitik dhe krijimi i zgjidhjeve teknologjike. Përvojat e mia në gazetari, prezantime publike dhe aktivitete sportive kanë forcuar aftësitë komunikuese, disiplinën dhe vetëbesimin.</p>
     </section>
 
     <section class="section" id="arsimi">
       <div class="section-heading reveal">
-        <h2>ARSIMIMI</h2>
+        <h2>ARSIMI</h2>
       </div>
       <div class="timeline">
         <article class="timeline-item reveal">
@@ -243,8 +228,7 @@ Sukses i shkëlqyeshëm</p>
         </article>
         <article class="timeline-item reveal">
           <h3>Arsimi fillor</h3>
-          <p>Përfunduar me sukses
-të shkëlqyeshëm dhe sjellje shëmbullore</p>
+          <p>Përfunduar me sukses të shkëlqyeshëm dhe sjellje shembullore</p>
         </article>
       </div>
     </section>
@@ -259,20 +243,13 @@ të shkëlqyeshëm dhe sjellje shëmbullore</p>
 – Projekti AAB Chatbot</h3>
           <p>Kolegji AAB  | 
 Janar 2026 – aktualisht</p>
-          <ul><li>Zhvilluese e asistentit virtual të Kolegjit, në organizimin e informacionit
-institucional dhe lehtësimin e qasjes në informacionet e Kolegjit për studentet
-aktual, studenteve të ardhshëm, profesorëve dhe të gjithë të interesuave për
-Kolegjin.</li></ul>
+          <ul><li>Zhvillimi i asistentit virtual të Kolegjit AAB, me fokus në organizimin e informacionit institucional dhe lehtësimin e qasjes në të për studentët aktualë dhe të ardhshëm, profesorët dhe të gjithë të interesuarit për Kolegjin.</li></ul>
         </article>
         <article class="timeline-item reveal">
           <h3>Praktikante e IT-së</h3>
           <p>Kolegji AAB  |  2026
 – aktualisht</p>
-          <ul><li>Monitorim i laboratorëve
-kompjuterik; kontroll i funksionalitetit të kompjuterëve dhe pajisjeve;
-identifikim dhe raportim i problemeve teknike; verifikim i programeve të
-instaluara; instalim dhe konfigurim i aplikacioneve të nevojshme për mësim;
-mirëmbajtje bazike dhe ndihmë në zgjidhjen e problemeve.</li></ul>
+          <ul><li>Monitorimi i laboratorëve kompjuterikë; kontrolli i funksionimit të kompjuterëve dhe pajisjeve; identifikimi dhe raportimi i problemeve teknike; verifikimi i programeve të instaluara; instalimi dhe konfigurimi i aplikacioneve të nevojshme për mësim; mirëmbajtja bazë dhe ndihma në zgjidhjen e problemeve.</li></ul>
         </article>
         <article class="timeline-item reveal">
           <h3>Arkëtare – Albi
@@ -282,7 +259,7 @@ Market, Albi Mall</h3>
           <h3>Arkëtare – KAM Market</h3>
         </article>
         <article class="timeline-item reveal">
-          <h3>Cashier – Adi Bakery</h3>
+          <h3>Arkëtare – Adi Bakery</h3>
         </article>
       </div>
     </section>
@@ -294,21 +271,12 @@ Market, Albi Mall</h3>
       <div class="project-grid">
         <article class="project-card reveal">
           <p class="project-number">1.</p><h3>AAB Chatbot</h3>
-          <p class="tags">Python  |  Projekt real ende në zhvillim dhe testim..</p>
+          <p class="tags">Python  |  Projekt real, ende në zhvillim dhe testim.</p>
           <ul>
-            <li>Asistent virtual për studentët,
-profesorët dhe përdoruesit e jashtëm të Kolegjit AAB, që lehtëson qasjen në
-informacione për fakultetet, programet akademike, shërbimet dhe lokacionet.</li>
-            <li>Kontribut në logjikën e
-sistemit: përpunimin e pyetjeve, organizimin e informacionit institucional dhe
-gjenerimin e përgjigjeve.</li>
-            <li>Sistem i ndërtuar me logjikë
-algoritmike, pa integrim të një modeli të jashtëm gjenerues të inteligjencës
-artificiale; funksionalitetet testohen dhe përmirësohen vazhdimisht.</li>
-            <li>I prezantuar në aktivitete
-akademike dhe teknologjike; pas përfundimit të zhvillimit dhe testimit pritet
-të publikohet në faqen zyrtare të kolegjit duke qenë gati për të kthyer cdo lloj
-pyetje për Kolegjin AAB për të gjithë të interesuarit.</li>
+            <li>Asistent virtual që u lehtëson studentëve, profesorëve dhe përdoruesve të jashtëm të Kolegjit AAB qasjen në informacionet për fakultetet, programet akademike, shërbimet dhe vendndodhjet.</li>
+            <li>Kontribut në zhvillimin e logjikës së sistemit, duke përfshirë përpunimin e pyetjeve, organizimin e informacionit institucional dhe gjenerimin e përgjigjeve.</li>
+            <li>Sistem i ndërtuar mbi logjikë algoritmike, pa integrim të një modeli të jashtëm të inteligjencës artificiale gjeneruese. Funksionalitetet testohen dhe përmirësohen vazhdimisht.</li>
+            <li>Projekti është prezantuar në aktivitete akademike dhe teknologjike. Pas përfundimit të zhvillimit dhe testimit, sistemi pritet të publikohet në faqen zyrtare të Kolegjit AAB, ku do t'u përgjigjet pyetjeve të të interesuarve.</li>
           </ul>
         </article>
         <article class="project-card reveal">
@@ -321,9 +289,7 @@ Projekt akademik ende në zhvillim dhe testim…</p>
             <li>Koncept për analizimin e
 pamjeve nga kamerat dhe identifikimin e aktiviteteve potencialisht të dyshimta,
 si përleshjet fizike, personat me maska dhe prania e armëve.</li>
-            <li>Parashihen përdorimi i
-teknikave Computer Vision dhe Machine Learning, gjenerimi i alarmeve dhe
-ruajtja e pamjeve si dëshmi, me verifikim nga personeli përgjegjës.</li>
+            <li>Parashikohet përdorimi i teknikave Computer Vision dhe Machine Learning, gjenerimi i alarmeve dhe ruajtja e pamjeve si dëshmi, me verifikim nga personeli përgjegjës.</li>
           </ul>
         </article>
         <article class="project-card reveal">
@@ -380,32 +346,23 @@ metodave.</li></ul>
         <article class="project-card reveal">
           <p class="project-number">8.</p><h3>Lojë me numra</h3>
           <p class="tags">Java</p>
-          <ul><li>Lojë e thjeshtë dhe e bazuar në
-logjikë.Nga numrat që fut ajo kthen numrin më të madh, më të vogël dhe
-mesatarin në një mënyrë më atraktive.</li></ul>
+          <ul><li>Lojë e thjeshtë logjike që, bazuar në numrat e dhënë, paraqet numrin më të madh, numrin më të vogël dhe mesataren në mënyrë tërheqëse.</li></ul>
         </article>
         <article class="project-card reveal">
           <p class="project-number">9.</p><h3>Lojë: Drita dhe
 Hija</h3>
           <p class="tags">Java 
 | Projekt akademik ende në zhvillim…</p>
-          <ul><li>Lojë bashkëpunuese për dy
-lojtarë, me mekanika interaktive, nivele te ndryshme, kontrolle të njëkohshme
-dhe zbulim të përplasjeve</li></ul>
+          <ul><li>Lojë bashkëpunuese për dy lojtarë, me mekanika interaktive, nivele të ndryshme, kontrolle të njëkohshme dhe zbulim të përplasjeve.</li></ul>
         </article>
         <article class="project-card reveal">
           <p class="project-number">11.</p><h3>Weather App</h3>
           <p class="tags">HTML 
 | CSS  | Python |    Projekt akademik ende në zhvillim…</p>
-          <ul><li>Zhvillimi i një aplikacioni web
-që analizon kushtet e motit në lokacione të ndryshme në Kosovë dhe rekomandon
-destinacione, aktivitete dhe kohën më të përshtatshme për dalje. Përfshin
-parashikimin orë pas ore, krahasimin e lokacioneve, sugjerimet për veshje dhe
-një asistent bisedor për rekomandime të personalizuara.</li></ul>
+          <ul><li>Zhvillimi i një aplikacioni ueb që analizon kushtet e motit në vendndodhje të ndryshme në Kosovë dhe rekomandon destinacione, aktivitete dhe kohën më të përshtatshme për dalje. Përfshin parashikimin orë pas ore, krahasimin e vendndodhjeve, sugjerime për veshje dhe një asistent bisedor për rekomandime të personalizuara.</li></ul>
         </article>
         <article class="project-card reveal">
-          <p class="project-number">12.</p><h3>Online Shop –
-Databazë</h3>
+          <p class="project-number">12.</p><h3>Dyqan online – baza e të dhënave</h3>
           <p class="tags">SQL  |
  ER-Diagram   |  SSMS - 22</p>
           <ul><li>Projektimi dhe organizimi i
@@ -416,22 +373,18 @@ si dhe menaxhimin e të dhënave për produktet, klientët dhe porositë.</li></
         <article class="project-card reveal">
           <p class="project-number">13.</p><h3>Sistem për analizën
 e kodit Java</h3>
-          <p class="tags">Python 
-|  Flask  |  HTML
-| CSS | Regex |  Jinja 2t</p>
-          <ul><li>Zhvillimi i një aplikacioni web
+          <p class="tags">Python  |  Flask  |  HTML  |  CSS  |  Regex  |  Jinja2</p>
+          <ul><li>Zhvillimi i një aplikacioni ueb
 në Python që analizon në mënyrë statike kodin Java, identifikon gabimet
 sintaksore dhe strukturore, vlerëson cilësinë e kodit dhe gjeneron sugjerime
 për përmirësim përmes një motori të bazuar në rregulla (Rule-Based Engine).</li></ul>
         </article>
         <article class="project-card reveal">
-          <p class="project-number">14.</p><h3>Dizajnimi dhe Implementimi
-I Rrjetit Kompjuterik</h3>
-          <p class="tags">Cisco Packet Tracker  |  Ipv4,Subnetting,
-Router, Switch  |  Configurim</p>
+          <p class="project-number">14.</p><h3>Projektimi dhe zbatimi i rrjetit kompjuterik</h3>
+          <p class="tags">Cisco Packet Tracer  |  IPv4, subnetimi, ruteri, komutatori  |  konfigurimi</p>
           <ul><li>Projektimi dhe simulimi i një
-rrjeti kompjuterik për dy departamente, duke përfshirë konfigurimin e router-it
-dhe switch-ëve, adresimin IP, subnetimin dhe testimin e komunikimit ndërmjet
+rrjeti kompjuterik për dy departamente, duke përfshirë konfigurimin e ruterit
+dhe komutatorëve, adresimin IP, subnetimin dhe testimin e komunikimit ndërmjet
 pajisjeve përmes komandës Ping.</li></ul>
         </article>
       </div>
@@ -447,17 +400,14 @@ pajisjeve përmes komandës Ping.</li></ul>
 Prompts to AI Agents and Real-World Solutions</h3>
           <p>4 nëntor 2026  | 
 Fakulteti i Shkencave Kompjuterike, AAB, në bashkëpunim me AI Everywhere</p>
-          <ul><li>Njohuri mbi AI Agents,
-automatizimin dhe zbatimet praktike të inteligjencës artificiale.</li></ul>
+          <ul><li>Njohuri për agjentët e inteligjencës artificiale, automatizimin dhe zbatimet praktike të saj.</li></ul>
         </article>
         <article class="timeline-item reveal">
           <h3>GitHub Copilot Dev
 Days Workshop 2026</h3>
           <p>27 tetor 2026  | 
 Albanian Azure User Group, Kolegji AAB</p>
-          <ul><li>Njohje me veglat e zhvillimit
-të softuerit të asistuara nga inteligjenca artificiale dhe përdorimin e GitHub
-Copilot.</li></ul>
+          <ul><li>Njohje me mjetet e zhvillimit të softuerit të mbështetura nga inteligjenca artificiale dhe përdorimin e GitHub Copilot.</li></ul>
         </article>
         <article class="timeline-item reveal">
           <h3>Mirënjohje nga
@@ -499,9 +449,9 @@ Java, C#, PHP, JavaScript, SQL.</p></article>
         <article class="skill-group reveal"><h3>Zhvillimi i aplikacioneve ueb</h3><p>HTML, CSS, JavaScript, Node.js, Express.js, PHP, EJS.</p></article>
         <article class="skill-group reveal"><h3>Bazat e të dhënave</h3><p>MySQL, PostgreSQL,
 SQL Server, phpMyAdmin, Supabase.</p></article>
-        <article class="skill-group reveal"><h3>Frameworks dhe veglat e zhvillimit</h3><p>.NET, GitHub, Visual Studio, Visual Studio Code, Eclipse, XAMPP,
+        <article class="skill-group reveal"><h3>Kornizat dhe veglat e zhvillimit</h3><p>.NET, GitHub, Visual Studio, Visual Studio Code, Eclipse, XAMPP,
 Laragon, Apache.</p></article>
-        <article class="skill-group reveal"><h3>Inteligjenca artificiale dhe Machine Learning</h3><p>Logistic Regression, Random Forest, Computer Vision,
+        <article class="skill-group reveal"><h3>Inteligjenca artificiale dhe mësimi makinerik</h3><p>Logistic Regression, Random Forest, Computer Vision,
 klasifikimi binar, përgatitja e të dhënave (Dataset Preparation) dhe trajnimi i
 modeleve (Model Training).</p></article>
       </div>
@@ -597,8 +547,7 @@ ndaj mësimit, disiplinë dhe përgjegjësi.</li></ul></article>
 publik.</li>
         <li>Përgjegjësi, organizim i
 detyrave dhe menaxhim i kohës.</li>
-        <li>Përshtatje me teknologji dhe
-vegla të reja.</li>
+        <li>Përshtatje me teknologjitë dhe veglat e reja.</li>
         <li>Gatishmëri për të mësuar, për
 të përballuar sfida dhe për zhvillim të vazhdueshëm profesional në IT.</li>
       </ul>
@@ -611,7 +560,7 @@ e teknologjisë.”</blockquote>
 
     <footer class="contact" id="kontakti">
       <div class="section-heading reveal">
-        <h2>TELEFON  /  EMAIL  /  GITHUB  /  LINKEDIN</h2>
+        <h2>TELEFON  /  E-POSTË  /  GITHUB  /  LINKEDIN</h2>
       </div>
       <div class="contact-links reveal">
         <a href="tel:+38345493181">(+383) 045 493
@@ -626,6 +575,6 @@ e teknologjisë.”</blockquote>
     </footer>
   </main>
 
-  <script src="script.js"></script>
+  <script src="script.js?v=language-toggle"></script>
 </body>
 </html>

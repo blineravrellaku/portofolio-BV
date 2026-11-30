@@ -746,9 +746,16 @@ a { color: inherit; text-decoration: none; }
 }
 
 @media (max-width: 380px) {
-  .header-actions { left: calc(50% + 8px); gap: 5px; }
+  .header-actions { left: calc(50% - 4px); gap: 4px; }
   .language-toggle,
-  .contact-toggle { padding-right: 9px; padding-left: 9px; font-size: 9px; }
+  .contact-toggle,
+  .gallery-toggle {
+    min-height: 36px;
+    padding: 7px 5px;
+    gap: 3px;
+    font-size: 8px;
+    letter-spacing: 0.03em;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
