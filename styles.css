@@ -475,6 +475,11 @@ a { color: inherit; text-decoration: none; }
   font-size: 13px;
   white-space: pre-line;
 }
+.timeline-item .external-link a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.timeline-item .external-link a:hover { color: #9d2925; }
 .timeline-item ul,
 .project-card ul,
 .personal-skills {
