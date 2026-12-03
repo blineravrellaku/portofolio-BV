@@ -253,10 +253,12 @@ function setLanguage(language) {
   });
 
   document.querySelectorAll(".language-option").forEach((option) => {
-    option.classList.toggle("active", option.dataset.language === language);
+    const isActive = option.dataset.language === language;
+    option.classList.toggle("active", isActive);
+    option.setAttribute("aria-pressed", String(isActive));
   });
   if (languageToggle) {
-    languageToggle.setAttribute("aria-label", isEnglish ? "Switch to Albanian" : "Kalo në anglisht");
+    languageToggle.setAttribute("aria-label", isEnglish ? "Language" : "Gjuha");
   }
   navigation.setAttribute("aria-label", isEnglish ? "Main navigation" : "Navigimi kryesor");
   const menuIsOpen = navigation.classList.contains("open");
@@ -280,9 +282,11 @@ function setLanguage(language) {
 }
 
 if (languageToggle) {
-  languageToggle.addEventListener("click", () => {
-    const nextLanguage = document.documentElement.lang === "sq" ? "en" : "sq";
-    setLanguage(nextLanguage);
+  languageToggle.addEventListener("click", (event) => {
+    const option = event.target.closest(".language-option");
+    if (option) {
+      setLanguage(option.dataset.language);
+    }
   });
 }
 

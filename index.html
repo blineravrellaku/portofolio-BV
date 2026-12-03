@@ -26,11 +26,11 @@
       <a href="#kontakti">TELEFON  /  E-POSTË</a>
     </nav>
     <div class="header-actions">
-      <button class="language-toggle" type="button" aria-label="Kalo në anglisht">
-        <span class="language-option active" data-language="sq">SHQIP</span>
+      <div class="language-toggle" role="group" aria-label="Gjuha">
+        <button class="language-option active" type="button" data-language="sq" aria-pressed="true">SHQIP</button>
         <span class="language-divider">/</span>
-        <span class="language-option" data-language="en">ENGLISH</span>
-      </button>
+        <button class="language-option" type="button" data-language="en" aria-pressed="false">ENGLISH</button>
+      </div>
       <button class="gallery-toggle" type="button" aria-controls="gallery-modal" aria-expanded="false">GALERI</button>
       <button class="contact-toggle" type="button" aria-controls="contact-modal" aria-expanded="false">KONTAKT</button>
     </div>
