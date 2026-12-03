@@ -198,6 +198,8 @@ const translations = {
   "GitHub Copilot DevDays Workshop – aktivitet praktik në laboratorin e Kolegjit AAB": "GitHub Copilot DevDays Workshop – practical activity in the AAB College laboratory",
   "Build with AI – workshop për AI Agents dhe zgjidhje reale": "Build with AI – workshop on AI Agents and real-world solutions",
   "BEYOND AI – workshop mbi inteligjencën artificiale në Kolegjin AAB": "BEYOND AI – Artificial Intelligence Workshop at AAB College",
+  "Punëtoria Nga ideja te prototipi yt me AI – aktivitet praktik": "From Idea to Your AI Prototype – hands-on workshop",
+  "Foto grupore nga punëtoria Nga ideja te prototipi yt me AI": "Group photo from the From Idea to Your AI Prototype workshop",
   "DOKU.TECH 2026 – ekipet prezantuese të AAB Chatbot": "DOKU.TECH 2026 – the AAB Chatbot presentation teams",
   "DOKU.TECH 2026 – prezantim para vizitorëve dhe mediave": "DOKU.TECH 2026 – presentation to visitors and media",
   "DOKU.TECH 2026 – ekipi i Kolegjit AAB dhe ekipet studente": "DOKU.TECH 2026 – AAB College team and student teams",
