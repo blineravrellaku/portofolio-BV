@@ -155,14 +155,6 @@ const translations = {
   "Nga ideja te prototipi yt me AI – Punëtori": "From Idea to Your AI Prototype – Workshop",
   "2 dhjetor 2026 | Fakulteti i Shkencave Kompjuterike, Kolegji AAB": "December 2, 2026 | Faculty of Computer Sciences, AAB College",
   "E udhëhequr nga Drin Perçuku (Senior Software Engineer). Punëtori praktike e fokusuar në përdorimin e mjeteve të inteligjencës artificiale për shndërrimin e ideve në prototipe digjitale. Në kuadër të punës në grup, identifikuam një problem, zhvilluam një ide dhe krijuam një prototip të një detektivi me AI përmes ushtrimeve praktike dhe zgjidhjes kreative të problemeve.": "Led by Drin Perçuku (Senior Software Engineer). Hands-on workshop focused on using AI tools to transform ideas into digital prototypes. Worked in a team to identify a problem, develop an idea and create an AI detective prototype through practical exercises and creative problem-solving.",
-  "BEYOND AI – Workshop mbi Inteligjencën Artificiale": "BEYOND AI – Artificial Intelligence Workshop",
-  "2 Dhjetor 2026 | Kolegji AAB, Prishtinë, Kosovë": "2 December 2026 | AAB College, Prishtina, Kosovo",
-  "Mora pjesë në workshop-in “BEYOND AI”, organizuar nga Qendra për Karrierë e Kolegjit AAB në bashkëpunim me OLL KORRECT L.L.C., me rastin e Ditës Ndërkombëtare të Aftësive Kompjuterike (Computer Literacy Day).": "Participated in the “BEYOND AI” workshop, organized by the AAB Career Center in collaboration with OLL KORRECT L.L.C., on the occasion of International Computer Literacy Day.",
-  "Gjatë aktivitetit u prezantuan mundësitë e inteligjencës artificiale përmes shfaqjes së filmave të gjeneruar me AI dhe diskutimeve mbi modelet e mëdha gjuhësore (LLM – Large Language Models).": "During the workshop, the possibilities of Artificial Intelligence were explored through screenings of AI-generated films and discussions about Large Language Models (LLMs).",
-  "Një nga pjesët më interesante ishte prezantimi i platformës:": "One of the highlights was the presentation of the platform:",
-  "Një platformë e zhvilluar nga vetë kompania OLL KORRECT L.L.C. Përfaqësuesit shpjeguan procesin e krijimit, trajnimit dhe përshtatjes së saj për të kuptuar gjuhën shqipe, dokumentet juridike dhe legjislacionin e Kosovës.": "An AI-powered platform developed by OLL KORRECT L.L.C. The company's representatives explained the development and training process behind the platform, including how it was adapted to understand the Albanian language, legal documents, and the legislation of Kosovo.",
-  "U demonstrua funksionimi i platformës në analizimin e dosjeve gjyqësore, identifikimin e fakteve dhe kundërthënieve, shqyrtimin e provave, krijimin e kronologjisë së rasteve, kërkimin e neneve ligjore dhe gjenerimin e argumenteve e strategjive juridike nga perspektiva e gjykatës, mbrojtjes dhe prokurorisë.": "The demonstration showcased the platform's capabilities in analyzing court case files, identifying facts and contradictions, examining evidence, creating case timelines, searching relevant legal provisions, and generating structured legal arguments and strategies from the perspectives of the court, defense, and prosecution.",
-  "Workshop-i më ofroi mundësinë të shoh nga afër se si njohuritë në AI dhe LLM mund të shndërrohen në produkte konkrete teknologjike, të zhvilluara për të zgjidhur nevoja specifike profesionale.": "The workshop provided an opportunity to explore how AI and LLM technologies can be transformed into practical technological solutions designed to address specific professional needs.",
   "12 gusht 2026 | Dita Ndërkombëtare e Rinisë": "August 12, 2026 | International Youth Day",
   "Përfaqësim i Kolegjit AAB dhe Fakultetit të Shkencave Kompjuterike si pjesë e ekipit studentor, me prezantimin e projektit AAB Chatbot në Kuvendin e Republikës së Kosovës.": "Representing AAB College and the Faculty of Computer Sciences as part of the student team, presenting the AAB Chatbot project at the Assembly of the Republic of Kosovo.",
   "Në aktivitet ishte e pranishme edhe Presidentja e Republikës së Kosovës, Albulena Haxhiu.": "The President of the Republic of Kosovo, Albulena Haxhiu, was also present.",
@@ -233,8 +225,8 @@ const translations = {
 };
 
 const translatableElements = document.querySelectorAll(
-  ".main-nav a, .eyebrow, .hero-quote, .section-heading h2, .profile-text, .timeline-item h3, " +
-  ".timeline-item p:not(.external-link), .timeline-item li, .certificate-media figcaption, .project-card h3, .project-card .tags, .project-card li, " +
+  ".main-nav a, .eyebrow, .hero-quote, .section-heading h2, .profile-text, .timeline-item h3:not(.language-specific), " +
+  ".timeline-item p:not(.external-link):not(.language-specific), .timeline-item li, .certificate-media figcaption, .project-card h3, .project-card .tags, .project-card li, " +
   ".skill-group h3, .skill-group p, .personal-skills li, .closing-quote, .hero-meta span, " +
   ".contact-toggle, .gallery-toggle, .contact-dialog-eyebrow, .contact-dialog h2, .contact-dialog-description, " +
   ".contact-dialog-label, .gallery-eyebrow, .gallery-dialog h2, .gallery-grid figcaption, .footer-gallery-description"
@@ -254,6 +246,10 @@ function setLanguage(language) {
   translatableElements.forEach((element) => {
     const original = element.dataset.originalText;
     element.textContent = isEnglish ? (translations[original] || original) : original;
+  });
+
+  document.querySelectorAll(".language-specific").forEach((element) => {
+    element.hidden = element.dataset.language !== language;
   });
 
   document.querySelectorAll(".language-option").forEach((option) => {
